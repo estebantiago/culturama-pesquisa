@@ -12,7 +12,7 @@
         <h1>Pesquisa Culturama</h1>
         <section>
             <form action="" method="get">
-
+                <!--
                 <fieldset>
                     <legend>Dados Pessoais</legend>
                     <label for="userName">Nome</label>
@@ -38,20 +38,20 @@
                     <input type="file" accept="image/*" name="userImage">
                     <br>
 
-                </fieldset>
+                </fieldset> -->
 
                 <fieldset>
                     <legend>
                         Perfil
                     </legend>
-                    <input type="radio" id="fem" name="genero" value="Feminino">
-                    <label for="fem">Feminino</label>
+                    <input type="radio"  name="userGender" value="Feminino">
+                    <label for="Feminino">Feminino</label>
 
-                    <input type="radio" id="masc" name="genero" value="Masculino">
-                    <label for="masc">Masculino</label>
+                    <input type="radio" name="userGender" value="Masculino">
+                    <label for="Masculino">Masculino</label>
 
-                    <input type="radio" id="notDefined" name="genero" value="Nao-informado">
-                    <label for="notDefined">Prefiro não dizer</label>
+                    <input type="radio" name="userGender" value="notInformed">
+                    <label for="notInformed">Prefiro não dizer</label>
 
                     <label for="maritedStatus">Estado Civil: </label>
                     <select name="maritedStatus">
@@ -61,6 +61,7 @@
                         <option value="divorciado">Divorciado</option>
 
                     </select>
+
 
                     <select name="userStates">
                         <option value="acre">Acre</option>
