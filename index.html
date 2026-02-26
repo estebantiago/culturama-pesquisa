@@ -1,56 +1,109 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pesquisa Culturama</title>
 </head>
+
 <body>
     <header>
         <h1>Pesquisa Culturama</h1>
         <section>
             <form action="" method="get">
 
-            <fieldset>
-                <legend>Dados Pessoais</legend>
-                <label for="userName" >Nome</label>
-                <input type="text" name="userName" required>
-                <br>
+                <fieldset>
+                    <legend>Dados Pessoais</legend>
+                    <label for="userName">Nome</label>
+                    <input type="text" name="userName" required>
+                    <br>
 
-                <label for="userAge">Idade</label>
-                <input type="number" name="userAge" min="12" max="100">
-                <br>
+                    <label for="userAge">Idade</label>
+                    <input type="number" name="userAge" min="12" max="100">
+                    <br>
 
-                <label for="birthDate">Data de Nascimento</label>
-                <input type="date" required>
-                <br>
-                <label for="userEmail">Email</label>
-                <input type="email" name="userEmail" required>
+                    <label for="birthDate">Data de Nascimento</label>
+                    <input type="date" required>
+                    <br>
+                    <label for="userEmail">Email</label>
+                    <input type="email" name="userEmail" required>
 
-                <br>
-                <label for="userPhoneNumber">Telefone</label>
-                <input type="tel" name="userPhoneNumber" pattern="[0-9]{11}" placeholder="DDD+ número sem espaço e sem ifém" required>
-                <br>
-                <label for="userImage">Upload de Fotos</label>
-                <input type="file" accept="image/*" name="userImage">
+                    <br>
+                    <label for="userPhoneNumber">Telefone</label>
+                    <input type="tel" name="userPhoneNumber" pattern="[0-9]{11}"
+                        placeholder="DDD+ número sem espaço e sem ifém" required>
+                    <br>
+                    <label for="userImage">Upload de Fotos</label>
+                    <input type="file" accept="image/*" name="userImage">
+                    <br>
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>
+                        Perfil
+                    </legend>
+                    <input type="radio" id="fem" name="genero" value="Feminino">
+                    <label for="fem">Feminino</label>
+
+                    <input type="radio" id="masc" name="genero" value="Masculino">
+                    <label for="masc">Masculino</label>
+
+                    <input type="radio" id="notDefined" name="genero" value="Nao-informado">
+                    <label for="notDefined">Prefiro não dizer</label>
+
+                    <label for="maritedStatus">Estado Civil: </label>
+                    <select name="maritedStatus">
+                        <option value="notDefined">Selecione</option>
+                        <option value="solteiro">Solteiro</option>
+                        <option value="casado">Casado</option>
+                        <option value="divorciado">Divorciado</option>
+
+                    </select>
+
+                    <select name="userStates">
+                        <option value="acre">Acre</option>
+                        <option value="alagoas">Alagoas</option>
+                        <option value="amapa">Amapá</option>
+                        <option value="amazonas">Amazonas</option>
+                        <option value="bahia">Bahia</option>
+                        <option value="ceara">Ceará</option>
+                        <option value="distritoFederal">Distrito Federal</option>
+                        <option value="espiritoSanto">Espirito Santo</option>
+                        <option value="goias">Goiás</option>
+                        <option value="maranhao">Maranhão</option>
+                        <option value="matoGrossoSul">Mato Grosso do Sul</option>
+                        <option value="matoGrosso">Mato Grosso</option>
+                        <option value="minasGerais">Minas Gerais</option>
+                        <option value="para">Pará</option>
+                        <option value="paraiba">Paraíba</option>
+                        <option value="parana">Paraná</option>
+                        <option value="pernambuco">Pernambuco</option>
+                        <option value="piaui">Piauí</option>
+                        <option value="rioDeJaneiro">Rio de Janeiro</option>
+                        <option value="rioGrandeNorte">Rio Grande do Norte</option>
+                        <option value="rioGrandeSul">Rio Grande do Sul</option>
+                        <option value="rondonia">Rondônia</option>
+                        <option value="roraima">Roraima</option>
+                        <option value="santaCatarina">Santa Catarina</option>
+                        <option value="saoPaulo">São Paulo</option>
+                        <option value="sergipe">Sergipe</option>
+                        <option value="tocantins">Tocantins</option>
+                    </select>
 
 
 
-                <br>
-
-
-
-
-
-
+                </fieldset>
                 <button type="submit">Enviar</button>
-            </fieldset>
+
 
 
 
             </form>
         </section>
     </header>
-    
+
 </body>
+
 </html>
