@@ -12,7 +12,7 @@
         <h1>Pesquisa Culturama</h1>
         <section>
             <form action="" method="get">
-                
+
                 <fieldset>
                     <legend>Dados Pessoais</legend>
                     <label for="name">Nome</label>
@@ -35,7 +35,7 @@
                         placeholder="DDD+ número sem espaço e sem ifém" required>
                     <br>
                     <label for="upload">Upload de Fotos</label>
-                    <input type="file" id="upload" accept="image/*"  name="userImage">
+                    <input type="file" id="upload" accept="image/*" name="userImage">
                     <br>
 
                 </fieldset>
@@ -44,7 +44,7 @@
                     <legend>
                         Perfil
                     </legend>
-                    <input type="radio" id="fem"  name="userGender" value="Feminino">
+                    <input type="radio" id="fem" name="userGender" value="Feminino">
                     <label for="fem">Feminino</label>
 
                     <input type="radio" id="masc" name="userGender" value="Masculino">
@@ -62,45 +62,48 @@
 
                     </select>
 
-
-                    <select name="userStates">
-                        <option value="acre">Acre</option>
-                        <option value="alagoas">Alagoas</option>
-                        <option value="amapa">Amapá</option>
-                        <option value="amazonas">Amazonas</option>
-                        <option value="bahia">Bahia</option>
-                        <option value="ceara">Ceará</option>
-                        <option value="distritoFederal">Distrito Federal</option>
-                        <option value="espiritoSanto">Espirito Santo</option>
-                        <option value="goias">Goiás</option>
-                        <option value="maranhao">Maranhão</option>
-                        <option value="matoGrossoSul">Mato Grosso do Sul</option>
-                        <option value="matoGrosso">Mato Grosso</option>
-                        <option value="minasGerais">Minas Gerais</option>
-                        <option value="para">Pará</option>
-                        <option value="paraiba">Paraíba</option>
-                        <option value="parana">Paraná</option>
-                        <option value="pernambuco">Pernambuco</option>
-                        <option value="piaui">Piauí</option>
-                        <option value="rioDeJaneiro">Rio de Janeiro</option>
-                        <option value="rioGrandeNorte">Rio Grande do Norte</option>
-                        <option value="rioGrandeSul">Rio Grande do Sul</option>
-                        <option value="rondonia">Rondônia</option>
-                        <option value="roraima">Roraima</option>
-                        <option value="santaCatarina">Santa Catarina</option>
-                        <option value="saoPaulo">São Paulo</option>
-                        <option value="sergipe">Sergipe</option>
-                        <option value="tocantins">Tocantins</option>
-                    </select>
+                    <label for="userSates">Estado: </label>
+                    <input list="listStates" id="userSates" type="text" >
+                    <datalist id="listStates">
+                        
+                            <option value="Acre">
+                            <option value="Alagoas">
+                            <option value="Amapá">
+                            <option value="Amazonas">
+                            <option value="Bahia">
+                            <option value="Ceará">
+                            <option value="Distrito Federal">
+                            <option value="Espirito Santo">
+                            <option value="Goiás">
+                            <option value="Maranhão">
+                            <option value="Mato Grosso do Sul">
+                            <option value="Mato Grosso">
+                            <option value="Minas Gerais">
+                            <option value="Pará">
+                            <option value="Paraíba">
+                            <option value="Paraná">
+                            <option value="Pernambuco">
+                            <option value="Piauí">
+                            <option value="Rio de Janeiro">
+                            <option value="Rio Grande do Norte">
+                            <option value="Rio Grande do Sul">
+                            <option value="Rondônia">
+                            <option value="Roraima">
+                            <option value="Santa Catarina">
+                            <option value="São Paulo">
+                            <option value="Sergipe">
+                            <option value="Tocantins">
+                    </datalist>
+                    
                     <br>
                     <label for="city">Cidade</label>
                     <input type="text" id="city" name="userCity">
-                     
+
 
 
 
                 </fieldset>
-               
+
                 <fieldset>
                     <legend>
                         Hábitos
@@ -117,9 +120,21 @@
                     <br>
                     <input type="checkbox" id="xx" name="social" value="X">
                     <label for="xx">X</label>
+                    <br>
+
+                    <label for="musicStyle">Estilo Musical:</label>
+                    <input list="styleType" id="musicStyle" name="userMusicStyle" type="text">
+                    <datalist id="styleType">
+                        <option value="Rock">
+                        <option value="Rap">
+                        <option value="Raggae">
+                        <option value="Samba">
+                    </datalist>
 
 
                 </fieldset>
+
+
 
                 <button type="submit">Enviar</button>
 
