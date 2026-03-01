@@ -67,6 +67,10 @@ input, select, textarea {
 textarea {
     min-height: 100px;
 }
+input[type="tel"],
+input[type="file"] {
+    margin-bottom: 0;
+}
 
 input[type="radio"], 
 input[type="checkbox"]{
@@ -85,6 +89,10 @@ input:invalid, select:invalid, textarea:invalid
 input:valid, select:invalid, textarea:invalid
 {
     border-color: green;
+}
+small {
+    display: inline-block;
+    margin-bottom: 20px;
 }
 
 button {
